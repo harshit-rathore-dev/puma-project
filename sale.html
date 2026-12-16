@@ -4,34 +4,51 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sale | Puma Inspired Website</title>
-  <link href="sale.html" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <nav class="navbar">
-      <h1 class="logo">PUMA</h1>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="men.html">Men</a></li>
-        <li><a href="women.html">Women</a></li>
-        <li><a href="kids.html">Kids</a></li>
-        <li><a href="sale.html" class="active">Sale</a></li>
-        <li><a href="index.html#rewards">Rewards</a></li>
-        <li><a href="index.html#reviews">Reviews</a></li>
-        <li><a href="index.html#help">Help</a></li>
-      </ul>
-      <div class="cart">Cart</div>
-    </nav>
-  </header>
+ <header>
+  <nav class="navbar">
+    <a href="index.html" class="logo-link"><h1 class="logo">PUMA</h1></a>
 
-  <section class="page-hero sale-hero">
-    <h2>Sale</h2>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="men.html">Men</a></li>
+      <li><a href="women.html">Women</a></li>
+      <li><a href="kids.html">Kids</a></li>
+      <li><a href="sale.html" class="active">Sale</a></li>
+      <li><a href="index.html#rewards">Rewards</a></li>
+      <li><a href="index.html#reviews">Reviews</a></li>
+      <li><a href="index.html#help">Help</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="login.html" class="nav-login">Login</a>
+      <a href="signup.html" class="nav-signup">Sign Up</a>
+      <span class="cart">🛒 Cart</span>
+    </div>
+  </nav>
+</header>
+
+  <section class="hero inner-hero sale-hero">
+  <div class="hero-content">
+    <span class="hero-tag">LIMITED TIME</span>
+    <h2>BIG<br><span class="highlight">SALE</span></h2>
     <p>Big discounts on your favourite styles.</p>
-  </section>
+    <div class="hero-details">
+      <span>Up to 40% Off</span>
+      <span>Selected Styles</span>
+      <span>From ₹2,999</span>
+    </div>
+    <div class="hero-actions">
+      <a href="#products" class="btn">Shop Sale</a>
+      <a href="index.html#help" class="btn btn-secondary">Return Policy</a>
+    </div>
+  </div>
+</section>
 
-  <section class="products sale-section">
+  <section class="products sale-section" id="products">
     <h2 class="section-title">Sale Collection</h2>
     <div class="product-grid">
 

@@ -4,14 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kids | Puma Inspired Website</title>
-  <link href="kids.html" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
   <header>
     <nav class="navbar">
-      <h1 class="logo">PUMA</h1>
+      <a href="index.html" class="logo-link"><h1 class="logo">PUMA</h1></a>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="men.html">Men</a></li>
@@ -22,57 +20,92 @@
         <li><a href="index.html#reviews">Reviews</a></li>
         <li><a href="index.html#help">Help</a></li>
       </ul>
-      <div class="cart">Cart</div>
+      <div class="nav-actions">
+        <a href="login.html" class="nav-login">Login</a>
+        <a href="signup.html" class="nav-signup">Sign Up</a>
+        <span class="cart">🛒 Cart</span>
+      </div>
     </nav>
   </header>
 
-  <section class="page-hero kids-hero">
-    <h2>Kids</h2>
-    <p>Fun, comfy and ready for play.</p>
+  <section class="hero inner-hero kids-hero">
+    <div class="hero-content">
+      <span class="hero-tag">KIDS' COLLECTION</span>
+      <h2>PLAY<br><span class="highlight">FEARLESS</span></h2>
+      <p>Comfortable and colorful styles for young champions.</p>
+      <div class="hero-details">
+        <span>Easy Fit</span>
+        <span>All-Day Comfort</span>
+        <span>From ₹2,999</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#products" class="btn">Shop Kids</a>
+        <a href="index.html#help" class="btn btn-secondary">Kids' Size Guide</a>
+      </div>
+    </div>
   </section>
 
-  <section class="products">
+  <section class="products" id="products">
     <h2 class="section-title">Kids' Collection</h2>
     <div class="product-grid">
-
       <div class="product-card">
         <span class="badge">NEW</span>
-        <img src="images/kids1.jpg" alt="Kids Shoe">
-        <h3>Smash Junior</h3>
+        <img src="images/kids1.jpg" alt="Kids Running Shoe">
+        <h3>Smash Kids</h3>
         <p class="price">₹3,499</p>
         <a href="#" class="btn">Add to Cart</a>
       </div>
-
       <div class="product-card">
         <img src="images/kids2.jpg" alt="Kids Sneaker">
         <h3>Rebound Kids</h3>
         <p class="price">₹4,299</p>
         <a href="#" class="btn">Add to Cart</a>
       </div>
-
       <div class="product-card">
         <img src="images/kids3.jpg" alt="Kids Running Shoe">
         <h3>Flyer Runner Jr</h3>
         <p class="price">₹2,999</p>
         <a href="#" class="btn">Add to Cart</a>
       </div>
-
       <div class="product-card">
         <img src="images/kids4.jpg" alt="Kids Sports Shoe">
         <h3>Anzarun Lite</h3>
         <p class="price">₹3,899</p>
         <a href="#" class="btn">Add to Cart</a>
       </div>
-
     </div>
   </section>
 
   <footer class="footer">
     <div class="footer-columns">
-
       <div class="footer-col">
         <h4>Shop</h4>
         <ul>
           <li><a href="men.html">Men</a></li>
           <li><a href="women.html">Women</a></li>
-          <li><a hr
+          <li><a href="kids.html">Kids</a></li>
+          <li><a href="sale.html">Sale</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="index.html#help">Contact Us</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Stores</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Puma Inspired Website. Mini project.</p>
+  </footer>
+</body>
+</html>
